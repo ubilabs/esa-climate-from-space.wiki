@@ -23,5 +23,5 @@
 
 ## Notes
 
-`colorMap`: predefined functions, or just min and max values?
-`timeFormat`: see https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat
+* `colorMap`: predefined functions, or just min and max values?
+* `timeFormat`: see https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat
