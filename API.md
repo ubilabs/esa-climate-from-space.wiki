@@ -109,3 +109,34 @@ Example:
   }
 ]
 ```
+
+## GET /stories/{id}/{id}-{lang}.json
+
+```
+{
+  "id": string,
+  "slides": [
+    {
+      "title": string,
+      "subtitle": string,
+      "bodytext": string,
+      "image": string
+    }
+  ]
+}
+```
+
+Example: 
+```
+{
+  "id": "story1",
+  "slides": [
+    {
+      "title": "Story slide 1",
+      "subtitle": "Das ist story slide 1",
+      "bodytext": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor option isi nobis quas ut.",
+      "image": "http://example.com/story1.jpeg"
+    }
+  ]
+}
+```
