@@ -47,6 +47,7 @@ Example:
 
 ```js
 {
+  "id": string,
   "type": "image" | "tiles",
   "timeFormat": {
     "year"?: 'numeric' | '2-digit';
@@ -66,6 +67,7 @@ Notes:
 Example:
 ```js
 {
+  "id: "sst",
   "type": "image",
   "timeFormat": {
     "year": "numeric",
