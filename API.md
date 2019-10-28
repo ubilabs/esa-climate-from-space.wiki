@@ -2,7 +2,7 @@
 
 ## GET /layers/layers-{lang}.json
 
-```
+```js
 [
   {
     "id": string,
@@ -20,7 +20,7 @@
 ```
 
 Example:
-```
+```js
 [
   {
     "id": "layer1",
@@ -45,7 +45,7 @@ Example:
 
 ## GET /layers/{id}/metadata.json
 
-```
+```js
 {
   "type": "image" | "tiles",
   "timeFormat": {
@@ -64,7 +64,7 @@ Notes:
 * `timestamps`: timestamps are in ISO 8601 format
 
 Example:
-```
+```js
 {
   "type": "image",
   "timeFormat": {
@@ -87,7 +87,7 @@ Example:
 
 ## GET /stories/stories-{lang}.json
 
-```
+```js
 [
   {
     "id": string,
@@ -99,7 +99,7 @@ Example:
 ```
 
 Example:
-```
+```js
 [
   {
     "id": "story1",
@@ -112,7 +112,7 @@ Example:
 
 ## GET /stories/{id}/{id}-{lang}.json
 
-```
+```js
 {
   "id": string,
   "slides": [
@@ -127,7 +127,7 @@ Example:
 ```
 
 Example: 
-```
+```js
 {
   "id": "story1",
   "slides": [
