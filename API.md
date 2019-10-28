@@ -67,7 +67,7 @@ Notes:
 Example:
 ```js
 {
-  "id: "sst",
+  "id": "sst",
   "type": "image",
   "timeFormat": {
     "year": "numeric",
