@@ -23,13 +23,13 @@
 ## Globe
 
 Example:
-`globe=Sl-124.95l15.86l29574927.06l6.28l-1.57l0.00l0.00`
+`globe=SI91.96I21.65I25003037.41I0.00I-90.00I0.00I1586947121690.00II`
 
 * `projection`: `S|M|P` Sphere, Mercator, Plat Carrée
 * `longitude`: in degrees
 * `latitude`: in degrees
 * `height`: in meters above ground
-* `heading`: camera heading in radians
-* `pitch`: camera pitch in radians
-* `roll`: camera roll in radians
+* `heading`: camera heading in degrees
+* `pitch`: camera pitch in degrees
+* `roll`: camera roll in degrees
 * `time`: time in milliseconds
