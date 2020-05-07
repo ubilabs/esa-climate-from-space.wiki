@@ -1,6 +1,4 @@
-# Tile generation steps
-
-## Download Data
+# Download Data
 
 - We download the netcdf files we are interested in from the ODP FTP server and upload them to our Cloud storage. See example script: https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/downloads/odp-ftp-ozone.sh
 
@@ -30,15 +28,15 @@ Notes:
   - greenhouse xch4
   - greenhouse xco2
 
-## Cloud workflow with xcube and gdal
+# Cloud workflow with xcube and gdal
 
 This Google Cloud Build workflow is defined here: https://github.com/ubilabs/esa-climate-from-space/blob/develop/ci/cloudbuild-tiles.yaml
 
-### 1. Download data
+## 1. Download data
 
 - Download the netcdf files from Cloud storage into the container's mounted volume
 
-### 2. Load into cate
+## 2. Load into cate
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/write-zarr.py
 
@@ -51,18 +49,18 @@ see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/write-za
 - Write worldfile for gdal
 - Write metadata file for out frontend app with timesteps, colormap, min/max, zoom-levels etc.
 
-### 3. Generate fullsize images with xcube
+## 3. Generate fullsize images with xcube
 
 - `xcube tile --verbose --config ./style.yaml --style cfs --output /data/images /data/dataset.zarr`
 - We only generate one large image per timestamp here because tiling takes too long with xcube - when xcube performance improves we can do the tiling here too without the next gdal step
 
-### 4. Generate tiles with gdal
+## 4. Generate tiles with gdal
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/gdal-tiles.sh
 
 - Use gdal2tiles to generate tiles for every timestep
 
-### 5. Generate upload folder
+## 5. Generate upload folder
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/prepare-tile-upload.sh
 
@@ -70,11 +68,11 @@ see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/prepare-
 - Move and rename files
 - Delete unnecessary files
 
-### 6. Upload files
+## 6. Upload files
 
 - Upload files into our "esa-cfs-tiles" bucket
 
-## Cloud workflow with gdal only
+# Cloud workflow with gdal only
 
 This Google Cloud Build workflow is defined here: https://github.com/ubilabs/esa-climate-from-space/blob/develop/ci/cloudbuild-tiles-reproject.yaml
 
@@ -92,11 +90,11 @@ Datasets which require this workflow for now:
 - sea_ice_sh
 - sea_surface_salinity
 
-### 1. Download data
+## 1. Download data
 
 - Download the netcdf files from Cloud storage into the container's mounted volume
 
-### 2. Load into cate
+## 2. Load into cate
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/write-zarr.py
 
@@ -107,7 +105,7 @@ see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/write-za
 - Write worldfile for gdal
 - Write metadata file for out frontend app with timesteps, colormap, min/max, zoom-levels etc.
 
-### 3. Reproject data
+## 3. Reproject data
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/gdal-reproject.sh
 
@@ -121,7 +119,7 @@ Notes: Some datasets have a very high resolution. For these we reduce the output
 - biomass
 - land_cover
 
-### 4. Generate upload folder
+## 4. Generate upload folder
 
 see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/prepare-tile-upload.sh
 
@@ -129,6 +127,6 @@ see https://github.com/ubilabs/esa-climate-from-space/blob/develop/data/prepare-
 - Move and rename files
 - Delete unnecessary files
 
-### 5. Upload files
+## 5. Upload files
 
 - Upload files into our "esa-cfs-tiles" bucket
