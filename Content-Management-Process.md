@@ -9,6 +9,15 @@ Each story's content will be managed in a structured sheet stored on the CSKE Sh
 Each story has a unique story ID, fields for the title and body text. For image captions and all text-based information that makes the story. Images and other assets have columns where references to the certain asset is listed.
 ### 1.2.2 Story Mapper for uploading a story 
 
+The Story Mapper provides multiple options for uploading content.
+
+#### 1.2.2.1 Story Sheet
+
+Option Story Sheet uploads a sheet from CSKE SharePoint, transforms it into JSON format and stores it to `esa-cfs-storage` Google Cloud Storage bucket. Story mapper only replaces the content of an existing story, which needs to be selected before performing the upload. To create a new story, it needs to be added the codebase manually.
+
+#### 1.2.2.1 Assets Zip
+
+Option Assets Zip uploads a ZIP-file containing assets for stories. Asset files are e.g. images, videos and caption files for videos. The uploaded Zip-file is extracted by the Cloud Function and its content is uploaded to the folder of the selected story id on `esa-cfs-storage` Google Cloud Storage bucket.
 
 # 2. Adding new data layers
 ## 2.1 Introduction
