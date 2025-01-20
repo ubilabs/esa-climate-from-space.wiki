@@ -10,4 +10,4 @@ Currently, stories are uploaded via the storymapper interface. Storymapper is a 
 ## 2.1 Introduction
 The mapper also supports uploading an asset zip file with for stories and uploading a layers spreadsheet file to edit names and descriptions of dataset layers.
 
-2.2 Process of creating, updating data layers and their descriptions
+## 2.2 Process of creating, updating data layers and their descriptions
