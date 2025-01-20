@@ -1,7 +1,7 @@
 # 1. Adding new stories via storymapper 
 ## 1.1.Introduction
 
-Currently, stories are uploaded via the storymapper interface. Storymapper is a service (i.e. a single GCP Cloud Function) which takes a spreadsheet file and a story id and transforms it into a valid story json file. When a file is added to the storymapper, an automatic Pull Request (PR) is created to the [esa-climate-from-space](https://github.com/ubilabs/esa-climate-from-space/) repository . This PR checks in files containing the added content in a standardized format. There will be one file for each story and language added. When the PR is merged into the repository,  the final files are uploaded to the current story folder on cloud storage. 
+Currently, stories are uploaded via the storymapper interface. Storymapper is a service (i.e. a single GCP Cloud Function) which takes a spreadsheet file and a story id and transforms it into a valid story json file. When a file is added to the storymapper, an automatic Pull Request (PR) is created to the [esa-climate-from-space](https://github.com/ubilabs/esa-climate-from-space/) repository. This PR checks in files containing the added content in a standardized format. There will be one file for each story and language added. When the PR is merged into the repository,  the final files are uploaded to the current story folder on cloud storage. 
 
 ## 1.2 Process of creating, updating stories and story content
 ### 1.2.1 Structured Sheet for story content
