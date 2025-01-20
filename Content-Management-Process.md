@@ -21,7 +21,7 @@ Option Assets Zip uploads a ZIP-file containing assets for stories. Asset files 
 
 # 2. Adding new data layers
 ## 2.1 Layers Sheet
-The above described story mapper also supports uploading a layers spreadsheet file to edit names and descriptions of dataset layers. The layers spreadsheet is a structured sheet stored on the CSKE SharePoint. It contains an id, type, name, short name, usage info and a description in multiple languages for each data layer shown in Climate From Space application. All layers uploaded with the layers spreadsheet will be available to latest deployed development version of Climate From Space.
+The above described story mapper also supports uploading a layers spreadsheet file to edit names and descriptions of dataset layers. The layers spreadsheet is a structured sheet stored on the CSKE SharePoint. It contains an id, type, name, short name, usage info and a description in multiple languages for each data layer shown in Climate From Space application. All layers uploaded with the layers spreadsheet will be stored in JSON format to `esa-cfs-storage` Google Cloud Storage bucket and available to latest deployed development version of Climate From Space.
 
 ## 2.2 Layer Data
 
