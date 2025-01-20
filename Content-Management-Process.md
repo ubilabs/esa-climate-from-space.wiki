@@ -20,7 +20,9 @@ Option Story Sheet uploads a sheet from CSKE SharePoint, transforms it into JSON
 Option Assets Zip uploads a ZIP-file containing assets for stories. Asset files are e.g. images, videos and caption files for videos. The uploaded Zip-file is extracted by the Cloud Function and its content is uploaded to the folder of the selected story id on `esa-cfs-storage` Google Cloud Storage bucket.
 
 # 2. Adding new data layers
-## 2.1 Introduction
-The above described story mapper also supports uploading an asset zip file for a layers spreadsheet file to edit names and descriptions of dataset layers.
+## 2.1 Layers Sheet
+The above described story mapper also supports uploading a layers spreadsheet file to edit names and descriptions of dataset layers. The layers spreadsheet is a structured sheet stored on the CSKE SharePoint. It contains an id, type, name, short name, usage info and a description in multiple languages for each data layer shown in Climate From Space application. All layers uploaded with the layers spreadsheet will be available within the application, after the automatically created Pull Request ist merged to the codebase.
 
-## 2.2 Process of creating, updating data layers and their descriptions
+## 2.2 Layer Data
+
+The data shown by the dataset layers needs to be preprocessed using the image processing pipeline, which was developed for this use case. A documentation explaining how to use the pipeline can be found [here](https://github.com/ubilabs/esa-climate-from-space/blob/master/pipeline/README.md). The pipeline generates raster images tiles for the layer of given id and stores them to `esa-cfs-tiles` Google Cloud Storage bucket. Layer data is referenced to layers created by layers spreadsheet by id and can be updated individually for each version of Climate From Space.
