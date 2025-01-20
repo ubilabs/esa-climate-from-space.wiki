@@ -12,6 +12,6 @@ Each story has a unique story ID, fields for the title and body text. For image 
 
 # 2. Adding new data layers
 ## 2.1 Introduction
-The mapper also supports uploading an asset zip file with for stories and uploading a layers spreadsheet file to edit names and descriptions of dataset layers.
+The above described story mapper also supports uploading an asset zip file for a layers spreadsheet file to edit names and descriptions of dataset layers.
 
 ## 2.2 Process of creating, updating data layers and their descriptions
