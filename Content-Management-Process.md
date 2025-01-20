@@ -7,7 +7,7 @@ Currently, stories are uploaded via the storymapper interface. Storymapper is a 
 ### 1.2.1 Structured Sheet for story content
 Each story's content will be managed in a structured sheet stored on the CSKE SharePoint and available for partners within the consortium.
 Each story has a unique story ID, fields for the title and body text. For image captions and all text-based information that makes the story. Images and other assets have columns where references to the certain asset is listed.
-1.2.2 Story Mapper for uploading a story 
+### 1.2.2 Story Mapper for uploading a story 
 
 
 # 2. Adding new data layers
